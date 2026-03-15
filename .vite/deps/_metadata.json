@@ -1,0 +1,102 @@
+{
+  "hash": "06b3796a",
+  "configHash": "bcdf3a54",
+  "lockfileHash": "8aff65b3",
+  "browserHash": "60e24f29",
+  "optimized": {
+    "@react-three/drei": {
+      "src": "../../node_modules/@react-three/drei/index.js",
+      "file": "@react-three_drei.js",
+      "fileHash": "34e02d5f",
+      "needsInterop": false
+    },
+    "@react-three/fiber": {
+      "src": "../../node_modules/@react-three/fiber/dist/react-three-fiber.esm.js",
+      "file": "@react-three_fiber.js",
+      "fileHash": "5cebdee4",
+      "needsInterop": false
+    },
+    "framer-motion": {
+      "src": "../../node_modules/framer-motion/dist/es/index.mjs",
+      "file": "framer-motion.js",
+      "fileHash": "87cf1800",
+      "needsInterop": false
+    },
+    "gsap": {
+      "src": "../../node_modules/gsap/index.js",
+      "file": "gsap.js",
+      "fileHash": "07242629",
+      "needsInterop": false
+    },
+    "gsap/ScrollTrigger": {
+      "src": "../../node_modules/gsap/ScrollTrigger.js",
+      "file": "gsap_ScrollTrigger.js",
+      "fileHash": "a24af96a",
+      "needsInterop": false
+    },
+    "lucide-react": {
+      "src": "../../node_modules/lucide-react/dist/esm/lucide-react.js",
+      "file": "lucide-react.js",
+      "fileHash": "ade523dd",
+      "needsInterop": false
+    },
+    "maath/random/dist/maath-random.esm": {
+      "src": "../../node_modules/maath/random/dist/maath-random.esm.js",
+      "file": "maath_random_dist_maath-random__esm.js",
+      "fileHash": "f18a02bf",
+      "needsInterop": false
+    },
+    "react-dom/client": {
+      "src": "../../node_modules/react-dom/client.js",
+      "file": "react-dom_client.js",
+      "fileHash": "bcae7f03",
+      "needsInterop": true
+    },
+    "react": {
+      "src": "../../node_modules/react/index.js",
+      "file": "react.js",
+      "fileHash": "84d071ca",
+      "needsInterop": true
+    },
+    "react/jsx-dev-runtime": {
+      "src": "../../node_modules/react/jsx-dev-runtime.js",
+      "file": "react_jsx-dev-runtime.js",
+      "fileHash": "267e1cee",
+      "needsInterop": true
+    }
+  },
+  "chunks": {
+    "chunk-BoAXSpZd": {
+      "file": "chunk-BoAXSpZd.js",
+      "isDynamicEntry": false
+    },
+    "client-DuoAmJBv": {
+      "file": "client-DuoAmJBv.js",
+      "isDynamicEntry": false
+    },
+    "hls-B9xDIMhE": {
+      "file": "hls-B9xDIMhE.js",
+      "isDynamicEntry": false
+    },
+    "index-0332b2ed.esm-BGGMivgO": {
+      "file": "index-0332b2ed.esm-BGGMivgO.js",
+      "isDynamicEntry": false
+    },
+    "jsx-runtime-BvT8z9fH": {
+      "file": "jsx-runtime-BvT8z9fH.js",
+      "isDynamicEntry": false
+    },
+    "react-three-fiber.esm-CxQzeA8M": {
+      "file": "react-three-fiber.esm-CxQzeA8M.js",
+      "isDynamicEntry": false
+    },
+    "three.module-DyIenUQl": {
+      "file": "three.module-DyIenUQl.js",
+      "isDynamicEntry": false
+    },
+    "vision_bundle-bsoH7_t-": {
+      "file": "vision_bundle-bsoH7_t-.js",
+      "isDynamicEntry": true
+    }
+  }
+}
